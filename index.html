@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow - Home</title>
+
+    <!--font-->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+    <link rel="shortcut icon" href="img/logo.ico" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <!--logo-->
+        <a href="index.html">
+          <div class="logo">
+            <img class="logo-icon" src="img/logo.png" alt="img" />
+            TaskFlow
+          </div>
+        </a>
+
+        <!--navigacia-->
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="mytodos.html">My Todos</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!--hlavný kontent-->
+    <main>
+      <!--hero-->
+      <section class="hero">
+        <h1>Welcome to TaskFlow</h1>
+        <p class="subtitle">
+          The ultimate task management solution to help you stay organized,
+          focused, and productive. Transform the way you manage your daily tasks
+          and achieve your goals.
+        </p>
+
+        <!--tlačidla-->
+        <div class="hero-buttons">
+          <a href="mytodos.html" class="btn btn-primary">Get Started &rarr;</a>
+          <a href="about.html" class="btn btn-outline">Learn more</a>
+        </div>
+      </section>
+
+      <!--karty-->
+      <section class="features">
+        <div class="grid-container-home">
+          <!--karta jedna-->
+          <div class="card-home">
+            <div class="card-header-color">
+              <img class="medium-icon" src="img/circle.png" alt="circle" />
+            </div>
+            <div class="card-body">
+              <h3>Easy Task Management</h3>
+              <p>
+                Create, edit, and complete tasks with a simple and intuitive
+                interface.
+              </p>
+            </div>
+          </div>
+
+          <!--karta dva-->
+          <div class="card-home">
+            <div class="card-header-color">
+              <img class="medium-icon" src="img/stack.png" alt="stack" />
+            </div>
+            <div class="card-body">
+              <h3>Organize by Categories</h3>
+              <p>
+                Group your tasks into categories for better organization and
+                clarity.
+              </p>
+            </div>
+          </div>
+
+          <!--karta tri-->
+          <div class="card-home">
+            <div class="card-header-color">
+              <img class="medium-icon" src="img/fast.png" alt="stack" />
+            </div>
+            <div class="card-body">
+              <h3>Boost Productivity</h3>
+              <p>Stay focused and accomplish more.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--footer-->
+    <footer>
+      <div class="footer-line"></div>
+      <p>&copy; 2025 Patrik Nociar - All rights reserved</p>
+    </footer>
+  </body>
+</html>

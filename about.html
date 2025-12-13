@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="sk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow - About</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+    <link rel="shortcut icon" href="img/logo.ico" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">
+          <div class="logo">
+            <img class="logo-icon" src="img/logo.png" alt="img" />
+            TaskFlow
+          </div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="mytodos.html">My Todos</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>About TaskFlow</h1>
+      <p class="subtitle">
+        TaskFlow is management tool for simple organizing of tasks.
+      </p>
+
+      <div class="about-container">
+        <div class="about-card">
+          <div class="card-body">
+            <p style="margin-bottom: 0.5rem; opacity: 1">
+              Goal of this project
+            </p>
+            <p style="font-size: 0.9rem; opacity: 0.8; max-width: 300px">
+              is to create simple but usable to do list manager.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-card">
+          <div class="card-header-color">
+            <img class="medium-icon" src="img/gear.png" alt="stack" />
+            <img
+              class="medium-icon"
+              style="width: 45px; height: 45px"
+              src="img/gear.png"
+              alt="stack"
+            />
+          </div>
+          <div class="card-body">
+            <p style="margin-bottom: 2px; opacity: 1">Patrik Nociar</p>
+            <p style="font-size: 14px; opacity: 0.8">
+              Lead developer of this Project
+            </p>
+          </div>
+        </div>
+
+        <div class="about-card">
+          <div class="card-body">
+            <h3 style="color: var(--primary-orange); margin-bottom: 8px">
+              Get In Touch
+            </h3>
+
+            <p style="margin-bottom: 24px">Have questions or feedback?</p>
+
+            <div class="contact-buttons">
+              <a href="http://github.com/original-name0/TaskFlow">
+                <button class="btn btn-white btn-small" style="display: flex">
+                  Github
+                  <img class="small-icon" src="img/github.png" alt="github" />
+                </button>
+              </a>
+              <a href="mailto:patrik.nociar123@gmail.com"
+                ><button class="btn btn-white btn-small" style="display: flex">
+                  Send Email
+                  <img class="small-icon" src="img/mail.png" alt="mail" />
+                </button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-line"></div>
+      <p>&copy; 2025 Patrik Nociar - All rights reserved</p>
+    </footer>
+  </body>
+</html>

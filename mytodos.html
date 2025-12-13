@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="sk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow - My Todos</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+    <link rel="shortcut icon" href="img/logo.ico" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">
+          <div class="logo">
+            <img class="logo-icon" src="img/logo.png" alt="img" />
+            TaskFlow
+          </div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="mytodos.html" class="active">My Todos</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>My Todo List</h1>
+      <p class="subtitle">Stay organized and productive</p>
+
+      <div class="input-group card-shadow">
+        <input type="text" id="todo-input" placeholder="Create what to do" />
+
+        <select id="todo-category" class="btn-small btn-grey-select">
+          <option value="">No Category</option>
+        </select>
+
+        <button id="add-btn" class="btn-small btn-primary">+ Add</button>
+      </div>
+
+      <div class="input-group card-shadow" style="padding: 24px">
+        <input type="text" id="search-input" placeholder="Search" />
+      </div>
+
+      <div id="todo-list-container">
+        <div class="empty-state card-shadow" id="empty-state-todos">
+          <span class="plus-icon">+</span>
+          <p>No todos found</p>
+          <small>Add new</small>
+        </div>
+
+        <ul id="todo-list"></ul>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-line"></div>
+      <p>&copy; 2025 Patrik Nociar - All rights reserved</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="sk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow - Categories</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+    <link rel="shortcut icon" href="img/logo.ico" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">
+          <div class="logo">
+            <img class="logo-icon" src="img/logo.png" alt="img" />
+            TaskFlow
+          </div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="mytodos.html">My Todos</a></li>
+          <li><a href="categories.html" class="active">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Categories</h1>
+      <p class="subtitle">Organize your tasks by categories</p>
+
+      <div class="input-group card-shadow">
+        <div>
+          <p>Create New Category</p>
+        </div>
+        <input type="text" id="category-input" placeholder="Create category" />
+        <button id="add-category-btn" class="btn-small btn-primary">
+          + Add
+        </button>
+      </div>
+
+      <div id="category-list-container">
+        <div class="empty-state card-shadow" id="empty-state-categories">
+          <span class="plus-icon">+</span>
+          <p>No categories found</p>
+          <small>Add new</small>
+        </div>
+
+        <ul id="category-list"></ul>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-line"></div>
+      <p>&copy; 2025 Patrik Nociar - All rights reserved</p>
+    </footer>
+  </body>
+</html>
