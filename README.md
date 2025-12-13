@@ -1,2 +1,2 @@
 ### TaskFlow
-Tento projekt bol vytvoreny ako semestrálna praca
+Tento projekt bol vytvoreny ako semestrálna praca.
